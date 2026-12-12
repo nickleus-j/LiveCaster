@@ -1,0 +1,40 @@
+@{
+    ViewData["Page"] = "watch";
+    var raw = (string)(ViewData["RawCode"] ?? "");
+}
+
+<section class="screen">
+    <div class="top-bar">
+        <div class="title-group">
+            <a class="btn ghost" asp-controller="Home" asp-action="Index">← Home</a>
+            <h2 id="watchStageTitle">Session</h2>
+            <span id="watchLiveBadge" class="live-badge" hidden><span class="dot"></span>Live</span>
+        </div>
+        <span class="sub-note">Session ID: <strong id="watchCodeDisplay">—</strong></span>
+    </div>
+
+    <div class="stage">
+        <video id="watchVideo" autoplay playsinline></video>
+        <span id="watchAudioOnlyBadge" class="audio-pill" hidden>Audio-only stream</span>
+        <div id="watchCaption" class="overlay-caption" hidden></div>
+        <div id="watchWatermark" class="overlay-watermark wm-br" hidden></div>
+
+        <div id="watchNotLive" class="not-live">
+            <span class="not-live-tag">Offline</span>
+            <h3>Session not live</h3>
+            <p id="watchNotLiveMsg">This session is not live right now. The presenter may not have started yet or may have ended the stream.</p>
+        </div>
+    </div>
+
+    <div class="meta-footer">
+        <span id="watchConnectionStatus">Waiting for presenter…</span>
+        <span>Audience view</span>
+    </div>
+</section>
+
+@section Scripts {
+    <script>
+    window.SS_RAW_CODE = @Html.Raw(System.Text.Json.JsonSerializer.Serialize(raw));
+  </script>
+    <script src="~/js/streamstage.js" asp-append-version="true" defer></script>
+}

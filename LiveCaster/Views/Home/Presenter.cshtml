@@ -1,0 +1,91 @@
+@{
+  ViewData["Page"] = "host";
+}
+
+<section class="screen">
+  <div class="top-bar">
+    <div class="title-group">
+      <a class="btn ghost" asp-controller="Home" asp-action="Index">← Home</a>
+      <h2 id="hostHeading">Presenter Studio</h2>
+      <span id="hostLiveBadge" class="live-badge" hidden><span class="dot"></span>Live</span>
+    </div>
+    <span class="sub-note">Session ID: <strong id="hostCodeDisplay">—</strong></span>
+  </div>
+
+  <div class="host-grid">
+    <aside class="sidebar">
+      <label class="field">
+        Stage name
+        <input id="stageNameInput" type="text" maxlength="40" placeholder="e.g. Nova Live" />
+      </label>
+
+      <div class="checks">
+        <span class="sub-note">Broadcast media</span>
+        <label class="check-row">
+          <input id="optAudio" type="checkbox" checked />
+          <span>Microphone (Audio)</span>
+        </label>
+        <label class="check-row">
+          <input id="optVideo" type="checkbox" checked />
+          <span>Camera (Video)</span>
+        </label>
+      </div>
+
+      <button id="goLiveBtn" class="btn primary big">Go live</button>
+      <button id="endLiveBtn" class="btn danger big" hidden>End broadcast</button>
+
+      <hr class="sep" />
+
+      <label class="field">
+        Live caption
+        <input id="captionInput" type="text" maxlength="140" placeholder="Type caption text…" />
+      </label>
+
+      <label class="field">
+        Watermark text
+        <input id="watermarkInput" type="text" maxlength="45" placeholder="e.g. © StageName" />
+      </label>
+
+      <label class="field">
+        Watermark corner
+        <select id="watermarkPos">
+          <option value="tl">Top left</option>
+          <option value="tr">Top right</option>
+          <option value="bl">Bottom left</option>
+          <option value="br" selected>Bottom right</option>
+        </select>
+      </label>
+
+      <hr class="sep" />
+
+      <label class="field">
+        Audience link
+        <div class="row-gap">
+          <input id="shareUrlInput" type="text" readonly />
+          <button id="copyLinkBtn" class="btn" type="button">Copy</button>
+        </div>
+      </label>
+    </aside>
+
+    <div>
+      <div class="stage">
+        <video id="hostVideo" class="mirrored" autoplay muted playsinline></video>
+        <span id="hostAudioOnlyBadge" class="audio-pill" hidden>Audio-only stream</span>
+        <div id="hostCaption" class="overlay-caption" hidden></div>
+        <div id="hostWatermark" class="overlay-watermark wm-br" hidden></div>
+        <div id="hostOfflineOverlay" class="not-live">
+          <span class="not-live-tag">Preview idle</span>
+          <h3>Ready to go live</h3>
+          <p>Enter a stage name, choose audio, video, or both, then click <strong>Go live</strong>.</p>
+        </div>
+      </div>
+      <div class="meta-footer">
+        <span>Presenter preview is muted locally to prevent audio feedback.</span>
+        <span id="hostPeerCount">0 audience peers</span>
+      </div>
+    </div>
+  </div>
+</section>
+@section Scripts{
+<script src="~/js/streamstage.js" asp-append-version="true" defer></script>
+}

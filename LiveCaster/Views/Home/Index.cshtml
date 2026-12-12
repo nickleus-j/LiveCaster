@@ -1,0 +1,23 @@
+﻿<section id="screen-home" class="screen">
+    <div class="hero">
+        <h1>Host or join a live session</h1>
+        <p>Start broadcasting with your stage name, audio/video choice, live captions, and watermarks — or join via session link.</p>
+    </div>
+
+    <div class="cards">
+        <div class="card">
+            <h2>Start a session</h2>
+            <p>Configure your stage name, choose microphone, camera, or both, add captions and watermarks, and share a join link.</p>
+            <a asp-controller="Home" asp-action="Presenter" class="btn primary big">Create presenter session</a>
+        </div>
+
+        <div class="card">
+            <h2>Join via link or code</h2>
+            <p>Paste a session link or enter a 6-character session ID to watch the broadcast.</p>
+            <form asp-controller="Home" asp-action="Watch" method="get" class="row-gap">
+                <input name="code" type="text" placeholder="e.g. A1B2C3 or /Watch?code=A1B2C3" maxlength="120" required />
+                <button type="submit" class="btn primary">Join</button>
+            </form>
+        </div>
+    </div>
+</section>
