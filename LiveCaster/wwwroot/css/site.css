@@ -451,3 +451,105 @@ video.mirrored {
   opacity: 1;
   transform: translateY(0);
 }
+nav a.navbar-brand {
+  white-space: normal;
+  text-align: center;
+  word-break: break-all;
+  color: #33F956;
+  text-decoration: none;
+  font-size: larger;
+}
+a.navbar-brand:visited {
+  color: #33E936;
+}
+.navbar {
+  display: flex;
+  align-items: center;
+  padding: 0.75rem 1rem;
+  color: var(--text);
+}
+
+.container-fluid {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+}
+
+.navbar-brand {
+  font-size: 1.25rem;
+  text-decoration: none;
+  color: #000;
+  font-weight: bold;
+}
+
+.navbar-toggler {
+  background: transparent;
+  border: 1px solid #ccc;
+  padding: 0.4rem 0.6rem;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+/* Hamburger icon fallback */
+.navbar-toggler-icon::before {
+  content: "☰";
+  font-size: 1.2rem;
+}
+
+.navbar-collapse {
+  display: none;
+  width: 100%;
+}
+
+.navbar-collapse.show {
+  display: block;
+}
+
+.navbar-nav {
+  list-style: none;
+  padding: 0;
+  margin: 0.5rem 0 0 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.nav-link {
+  text-decoration: none;
+  color: #212529;
+}
+nav a.nav-link {
+  color:#5b0788;
+}
+nav a.nav-link:hover {
+  background:#5b0788;
+  color: #fff;
+}
+footer a{
+  color: #1b6ec2;
+  text-decoration: none;
+}
+footer a:hover{
+  background-color: #1b6ec2;
+  color: #e2e3f5;
+  padding: 2px;
+}
+/* Desktop view (matches Bootstrap's 'sm' breakpoint of 576px) */
+@media (min-width: 576px) {
+  .navbar-toggler {
+    display: none;
+  }
+  .navbar-collapse {
+    display: flex !important;
+    width: auto;
+    flex-grow: 1;
+    margin-left: 1.5rem;
+  }
+  .navbar-nav {
+    flex-direction: row;
+    margin-top: 0;
+    gap: 1rem;
+  }
+}

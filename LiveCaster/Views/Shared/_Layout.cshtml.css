@@ -1,12 +1,17 @@
 ﻿/* Please see documentation at https://learn.microsoft.com/aspnet/core/client-side/bundling-and-minification
 for details on configuring this project to bundle and minify static web assets. */
 
-a.navbar-brand {
+nav a.navbar-brand {
   white-space: normal;
   text-align: center;
   word-break: break-all;
+  color: #33F956;
+  text-decoration: none;
+  font-size: larger;
 }
-
+a.navbar-brand:visited {
+  color: #33E936;
+}
 a {
   color: #0077cc;
 }
@@ -40,7 +45,6 @@ button.accept-policy {
 }
 
 .footer {
-  position: absolute;
   bottom: 0;
   width: 100%;
   white-space: nowrap;
