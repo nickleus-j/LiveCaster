@@ -1,0 +1,129 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<root>
+    <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+        <xsd:element name="root" msdata:IsDataSet="true">
+            
+        </xsd:element>
+    </xsd:schema>
+    <resheader name="resmimetype">
+        <value>text/microsoft-resx</value>
+    </resheader>
+    <resheader name="version">
+        <value>1.3</value>
+    </resheader>
+    <resheader name="reader">
+        <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    </resheader>
+    <resheader name="writer">
+        <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    </resheader>
+    <data name="MainLine" xml:space="preserve">
+        <value>Host or join a live session</value>
+    </data>
+    <data name="FeatureSentence" xml:space="preserve">
+        <value>Start broadcasting with your stage name, audio/video choice, live captions, and watermarks. Alternatively you may join via session link.</value>
+    </data>
+    <data name="SessionStart" xml:space="preserve">
+        <value>Start a session</value>
+    </data>
+    <data name="SessionDesc" xml:space="preserve">
+        <value>Set your stage name, choose microphone, camera, or both, add captions and watermarks, and share a join link.</value>
+    </data>
+    <data name="JoinHeader" xml:space="preserve">
+        <value>Join via link or code</value>
+    </data>
+    <data name="JoinDesc" xml:space="preserve">
+        <value>Paste a session link or enter a 6-character session ID to watch the broadcast.</value>
+    </data>
+    <data name="CreateSessionButton" xml:space="preserve">
+        <value>Create presenter session</value>
+    </data>
+    <data name="JoinButton" xml:space="preserve">
+        <value>Join</value>
+    </data>
+    <data name="JoinBoxPlaceholder" xml:space="preserve">
+        <value>e.g. A1B2C3 or /Watch?code=A1B2C3</value>
+    </data>
+    <data name="HomeText" xml:space="preserve">
+        <value>Home</value>
+    </data>
+    <data name="PrivacyText" xml:space="preserve">
+        <value>Privacy</value>
+    </data>
+    <data name="AppTitle" xml:space="preserve">
+        <value>LiveCaster</value>
+    </data>
+    <data name="PresenterConfigHeader" xml:space="preserve">
+        <value>Presenter Studio</value>
+    </data>
+    <data name="Live" xml:space="preserve">
+        <value>Live</value>
+    </data>
+    <data name="StageNameLabel" xml:space="preserve">
+        <value>Stage name</value>
+    </data>
+    <data name="BroadcastMedia" xml:space="preserve">
+        <value>Broadcast media</value>
+    </data>
+    <data name="AudioInput" xml:space="preserve">
+        <value>Microphone (Audio)</value>
+    </data>
+    <data name="VideoInput" xml:space="preserve">
+        <value>Camera (Video)</value>
+    </data>
+    <data name="GoLiveButton" xml:space="preserve">
+        <value>Go Live</value>
+    </data>
+    <data name="EndBroadcastButton" xml:space="preserve">
+        <value>End broadcast</value>
+    </data>
+    <data name="LiveCaptionLabel" xml:space="preserve">
+        <value>Live caption</value>
+    </data>
+    <data name="EnterCaptionPlaceholder" xml:space="preserve">
+        <value>Type caption text…</value>
+    </data>
+    <data name="WatermarkLabel" xml:space="preserve">
+        <value>Watermark text</value>
+    </data>
+    <data name="WatermarkPlaceholder" xml:space="preserve">
+        <value>e.g. © StageName</value>
+    </data>
+    <data name="PlaceWatermarkLabel" xml:space="preserve">
+        <value>Watermark corner</value>
+    </data>
+    <data name="TopLeft" xml:space="preserve">
+        <value>Top left</value>
+    </data>
+    <data name="Topright" xml:space="preserve">
+        <value>Top right</value>
+    </data>
+    <data name="BottomLeft" xml:space="preserve">
+        <value>Bottom left</value>
+    </data>
+    <data name="BottomRight" xml:space="preserve">
+        <value>Bottom right</value>
+    </data>
+    <data name="AudienceLinkLabel" xml:space="preserve">
+        <value>Audience link</value>
+    </data>
+    <data name="CopyButton" xml:space="preserve">
+        <value>Copy</value>
+    </data>
+    <data name="Audio-only-stream" xml:space="preserve">
+        <value>Audio-only stream</value>
+    </data>
+    <data name="IdlePreviewLabel" xml:space="preserve">
+        <value>Preview idle</value>
+    </data>
+    <data name="ReadyLiveHeader" xml:space="preserve">
+        <value>Ready to go live</value>
+    </data>
+    <data name="GoLiveInstructions" xml:space="preserve">
+        <value>Enter a stage name, choose audio, video, or both, then click Go live.</value>
+    </data>
+    <data name="MutedDisclaimer" xml:space="preserve">
+        <value>Presenter preview is muted locally to prevent audio feedback.</value>
+    </data>
+</root>

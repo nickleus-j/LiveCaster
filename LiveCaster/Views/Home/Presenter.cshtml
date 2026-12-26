@@ -5,9 +5,9 @@
 <section class="screen">
   <div class="top-bar">
     <div class="title-group">
-      <a class="btn ghost" asp-controller="Home" asp-action="Index">← Home</a>
-      <h2 id="hostHeading">Presenter Studio</h2>
-      <span id="hostLiveBadge" class="live-badge" hidden><span class="dot"></span>Live</span>
+      <a class="btn ghost" asp-controller="Home" asp-action="Index">← @Resources.HomeText</a>
+      <h2 id="hostHeading">@Resources.PresenterConfigHeader</h2>
+      <span id="hostLiveBadge" class="live-badge" hidden><span class="dot"></span>@Resources.Live</span>
     </div>
     <span class="sub-note">Session ID: <strong id="hostCodeDisplay">—</strong></span>
   </div>
@@ -15,54 +15,54 @@
   <div class="host-grid">
     <aside class="sidebar">
       <label class="field">
-        Stage name
+        @Resources.StageNameLabel
         <input id="stageNameInput" type="text" maxlength="40" placeholder="e.g. Nova Live" />
       </label>
 
       <div class="checks">
-        <span class="sub-note">Broadcast media</span>
+        <span class="sub-note">@Resources.BroadcastMedia</span>
         <label class="check-row">
           <input id="optAudio" type="checkbox" checked />
-          <span>Microphone (Audio)</span>
+          <span>@Resources.AudioInput</span>
         </label>
         <label class="check-row">
           <input id="optVideo" type="checkbox" checked />
-          <span>Camera (Video)</span>
+          <span>@Resources.VideoInput</span>
         </label>
       </div>
 
-      <button id="goLiveBtn" class="btn primary big">Go live</button>
-      <button id="endLiveBtn" class="btn danger big" hidden>End broadcast</button>
+      <button id="goLiveBtn" class="btn primary big">@Resources.GoLiveButton</button>
+      <button id="endLiveBtn" class="btn danger big" hidden>@Resources.EndBroadcastButton</button>
 
       <hr class="sep" />
 
       <label class="field">
-        Live caption
-        <input id="captionInput" type="text" maxlength="140" placeholder="Type caption text…" />
+        @Resources.LiveCaptionLabel
+        <input id="captionInput" type="text" maxlength="140" placeholder="@Resources.EnterCaptionPlaceholder" />
       </label>
 
       <label class="field">
-        Watermark text
-        <input id="watermarkInput" type="text" maxlength="45" placeholder="e.g. © StageName" />
+        @Resources.WatermarkLabel
+        <input id="watermarkInput" type="text" maxlength="45" placeholder="@Resources.WatermarkPlaceholder" />
       </label>
 
       <label class="field">
-        Watermark corner
+        @Resources.PlaceWatermarkLabel
         <select id="watermarkPos">
-          <option value="tl">Top left</option>
-          <option value="tr">Top right</option>
-          <option value="bl">Bottom left</option>
-          <option value="br" selected>Bottom right</option>
+          <option value="tl">@Resources.TopLeft</option>
+          <option value="tr">@Resources.Topright</option>
+          <option value="bl">@Resources.BottomLeft</option>
+          <option value="br" selected>@Resources.BottomRight</option>
         </select>
       </label>
 
       <hr class="sep" />
 
       <label class="field">
-        Audience link
+        @Resources.AudienceLinkLabel
         <div class="row-gap">
           <input id="shareUrlInput" type="text" readonly />
-          <button id="copyLinkBtn" class="btn" type="button">Copy</button>
+          <button id="copyLinkBtn" class="btn" type="button">@Resources.CopyButton</button>
         </div>
       </label>
     </aside>
@@ -70,22 +70,23 @@
     <div>
       <div class="stage">
         <video id="hostVideo" class="mirrored" autoplay muted playsinline></video>
-        <span id="hostAudioOnlyBadge" class="audio-pill" hidden>Audio-only stream</span>
+        <span id="hostAudioOnlyBadge" class="audio-pill" hidden>@Resources.Audio_only_stream</span>
         <div id="hostCaption" class="overlay-caption" hidden></div>
         <div id="hostWatermark" class="overlay-watermark wm-br" hidden></div>
         <div id="hostOfflineOverlay" class="not-live">
-          <span class="not-live-tag">Preview idle</span>
-          <h3>Ready to go live</h3>
-          <p>Enter a stage name, choose audio, video, or both, then click <strong>Go live</strong>.</p>
+          <span class="not-live-tag">@Resources.IdlePreviewLabel</span>
+          <h3>@Resources.ReadyLiveHeader</h3>
+          <p>@Resources.GoLiveInstructions</p>
         </div>
       </div>
       <div class="meta-footer">
-        <span>Presenter preview is muted locally to prevent audio feedback.</span>
+        <span>@Resources.MutedDisclaimer</span>
         <span id="hostPeerCount">0 audience peers</span>
       </div>
     </div>
   </div>
 </section>
+
 @section Scripts{
-<script src="~/js/streamstage.js" asp-append-version="true" defer></script>
+  <script src="~/js/streamstage.js" asp-append-version="true" defer></script>
 }
