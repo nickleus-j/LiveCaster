@@ -260,5 +260,11 @@ namespace LiveCaster {
                 return ResourceManager.GetString("MutedDisclaimer", resourceCulture);
             }
         }
+        
+        internal static string Unknown {
+            get {
+                return ResourceManager.GetString("Unknown", resourceCulture);
+            }
+        }
     }
 }

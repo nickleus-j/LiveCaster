@@ -126,4 +126,7 @@
     <data name="MutedDisclaimer" xml:space="preserve">
         <value>Presenter preview is muted locally to prevent audio feedback.</value>
     </data>
+    <data name="Unknown" xml:space="preserve">
+        <value>Unknown</value>
+    </data>
 </root>

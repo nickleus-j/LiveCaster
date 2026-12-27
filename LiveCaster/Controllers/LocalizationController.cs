@@ -23,7 +23,6 @@ public class LocalizationController : Controller
     {
         var cultureInfo = new CultureInfo(culture);
         
-        // Replace 'MyProject.Resources.Labels' with your generated .resx class
         ResourceManager rm = Resources.ResourceManager;
         ResourceSet resourceSet = rm.GetResourceSet(cultureInfo, createIfNotExists: true, tryParents: true);
 
@@ -37,8 +36,19 @@ public class LocalizationController : Controller
             }
         }
 
-        // In .NET Framework MVC, include JsonRequestBehavior.AllowGet
         return Json(translations); 
         
+    }
+    [HttpGet("/Localize/{key}")]
+    public JsonResult Get(string? key,string culture = "en-US")
+    {
+        var cultureInfo = new CultureInfo(culture);
+        
+        ResourceManager rm = Resources.ResourceManager;
+        ResourceSet resourceSet = rm.GetResourceSet(cultureInfo, createIfNotExists: true, tryParents: true);
+        IDictionary<string, string> result = new Dictionary<string, string>();
+        string sureKey = key ?? "AppTitle";
+        result.Add(new KeyValuePair<string, string>(sureKey,resourceSet.GetString(sureKey)??Resources.Unknown));
+        return Json(result);
     }
 }
