@@ -10,3 +10,4 @@ public record SessionState(
     string Watermark,
     string WmPos
 );
+public sealed record LocalizationMatch(string Key, string Value, double Score);

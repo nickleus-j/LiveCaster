@@ -6,6 +6,7 @@ var builder = WebApplication.CreateBuilder(args);
 builder.Services.AddControllersWithViews();
 builder.Services.AddSignalR();
 builder.Services.AddSingleton<SessionRegistry>();
+builder.Services.AddSingleton<LocalizationSearchService>();
 
 var app = builder.Build();
 
