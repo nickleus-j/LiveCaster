@@ -6,7 +6,7 @@
 <section class="screen">
     <div class="top-bar">
         <div class="title-group">
-            <a class="btn ghost" asp-controller="Home" asp-action="Index">← Home</a>
+            <a class="btn ghost" asp-controller="Home" asp-action="Index">← @Resources.HomeText</a>
             <h2 id="watchStageTitle">Session</h2>
             <span id="watchLiveBadge" class="live-badge" hidden><span class="dot"></span>Live</span>
         </div>
@@ -15,7 +15,7 @@
 
     <div class="stage">
         <video id="watchVideo" autoplay playsinline></video>
-        <span id="watchAudioOnlyBadge" class="audio-pill" hidden>Audio-only stream</span>
+        <span id="watchAudioOnlyBadge" class="audio-pill" hidden>@Resources.Audio_only_stream</span>
         <div id="watchCaption" class="overlay-caption" hidden></div>
         <div id="watchWatermark" class="overlay-watermark wm-br" hidden></div>
 
