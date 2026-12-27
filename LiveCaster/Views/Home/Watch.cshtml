@@ -1,9 +1,10 @@
+@using System.Text.Json
 @{
     ViewData["Page"] = "watch";
-    var raw = (string)(ViewData["RawCode"] ?? "");
+    var raw = ViewData["RawCode"] as string ?? string.Empty;
 }
 
-<section class="screen">
+<section class="screen" data-page="watch">
     <div class="top-bar">
         <div class="title-group">
             <a class="btn ghost" asp-controller="Home" asp-action="Index">← @Resources.HomeText</a>
@@ -32,9 +33,16 @@
     </div>
 </section>
 
+<aside class="signage" aria-label="Broadcast announcement">
+    <div class="signage__track">
+        <span class="signage__text">@Resources.MainLine</span>
+        <span class="signage__text" aria-hidden="true">@Resources.MainLine</span>
+    </div>
+</aside>
+
 @section Scripts {
     <script>
-    window.SS_RAW_CODE = @Html.Raw(System.Text.Json.JsonSerializer.Serialize(raw));
-  </script>
+        window.SS_RAW_CODE = @Json.Serialize(raw);
+    </script>
     <script src="~/js/streamstage.js" asp-append-version="true" defer></script>
 }

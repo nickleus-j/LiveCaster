@@ -55,8 +55,6 @@ public sealed class StreamHub : Hub
         }
     }
 
-    // ---------- Signaling relay (whole-SDP, ICE gathered before send) ----------
-
     public Task SendOffer(string watcherConnectionId, string sdpJson) =>
         Clients.Client(watcherConnectionId).SendAsync("offer", sdpJson);
 

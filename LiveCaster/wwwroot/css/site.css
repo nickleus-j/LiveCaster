@@ -521,7 +521,7 @@ a.navbar-brand:visited {
   color: #212529;
 }
 nav a.nav-link {
-  color:#5b0788;
+  color:#995baa;
 }
 nav a.nav-link:hover {
   background:#5b0788;
@@ -551,5 +551,45 @@ footer a:hover{
     flex-direction: row;
     margin-top: 0;
     gap: 1rem;
+  }
+}
+.signage {
+  overflow: hidden;
+  white-space: nowrap;
+  position: relative;
+}
+
+.signage__track {
+  display: inline-flex;
+  width: max-content;
+  animation: signage-scroll 8s linear infinite;
+}
+
+.signage__text {
+  padding-inline-end: 3rem;
+}
+
+.signage:hover .signage__track,
+.signage:focus-within .signage__track {
+  animation-play-state: paused;
+}
+
+@keyframes signage-scroll {
+  from {
+    transform: translateX(0);
+  }
+  to {
+    transform: translateX(-50%);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .signage__track {
+    animation: none;
+    transform: none;
+  }
+
+  .signage__text[aria-hidden="true"] {
+    display: none;
   }
 }
